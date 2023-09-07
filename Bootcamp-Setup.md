@@ -1,15 +1,17 @@
 ## Critical installations
-- [ ] Install [Git](https://git-scm.com/downloads)
+- [ ] Install [Git](https://git-scm.com/downloads). Verify that it has been installed by running `git --version`.
 - [ ] Sign up for a [GitHub account](https://github.com/signup?source=login)
 - [ ] Install Node.js. The preferred way is to use Node Version Manager (NVM)  
   * Mac/Linux: https://github.com/nvm-sh/nvm
     1. Run the `curl` command specified in the above link to download and run the installation script.
     2. Run `nvm install node` to install the latest version of Node.js. You may need to run this in a new terminal.
     3. Run `nvm use node`.
+    4. Run `npm --version` to verify that Node.js and NPM has been installed.
   * Windows: https://github.com/coreybutler/nvm-windows
     1. Follow the instructions in the above link to install NVM.
     2. Run `nvm install node` in a new terminal to install the latest version of Node.js.
     3. Run `nvm use node`.
+    4. Run `npm --version` to verify that Node.js and NPM has been installed.
 - [ ] Install an IDE such as [Visual Studio Code](https://code.visualstudio.com/), or have some other text editor (Vim, Emacs, Sublime Text, etc.) that you are comfortable working with. Notepad or Word or Wordpad does **NOT** count.
 
 ## Setting up your development environment
