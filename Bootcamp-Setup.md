@@ -27,4 +27,14 @@
 ```bash
 git clone URL_COPIED_IN_STEP_4
 ```
-TO BE CONTINUED
+7. `cd` into the cloned directory.
+8. Run the commands:
+```bash
+npm install
+npm run bootcamp-setup
+```
+9. To run the front end server, run:
+```bash
+cd frontend
+npm run dev
+```
