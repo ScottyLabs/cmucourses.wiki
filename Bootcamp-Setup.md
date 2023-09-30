@@ -41,5 +41,9 @@ npm run dev
 
 ## Making a change
 1. Go to [github.com/ScottyLabs/course-tool/issues](https://github.com/ScottyLabs/course-tool/issues) and find an issue to work on. It is highly recommended to find one tagged as `bootcamp` or `good first issue`.
-2. Edit your changes in the `frontend/` directory.
-3. Once you're confident of your changes, [create a **pull request**](https://github.com/ScottyLabs/course-tool/pulls).
+2. Create a new branch for you to work on the changes. Name the branch something sensible, like `andrewid/feature_name`.
+```bash
+git checkout -b BRANCH_NAME
+```
+3. Edit your changes in the `frontend/` directory.
+4. Once you're confident of your changes, [create a **pull request**](https://github.com/ScottyLabs/course-tool/pulls).
