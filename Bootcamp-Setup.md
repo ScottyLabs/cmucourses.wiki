@@ -47,3 +47,7 @@ git checkout -b ANDREW_ID/BRANCH_NAME
 ```
 3. Edit your changes in the `frontend/` directory.
 4. Once you're confident of your changes, [create a **pull request**](https://github.com/ScottyLabs/course-tool/pulls).
+5. If you want to return to the main branch, you can do:
+```bash
+git checkout main
+```
